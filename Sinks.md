@@ -1,5 +1,3 @@
-# Sinks
-
 ## TextFile Sink
 
 Save RDD as a text file, using serialization to convert PValue to string line. Use [RDD.saveAsTextFile](https://spark.apache.org/docs/latest/api/scala/index.html#org.apache.spark.rdd.RDD) method.
