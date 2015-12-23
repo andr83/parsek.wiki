@@ -1,12 +1,10 @@
-# Sources
-
 ## TextFile Source
 
 Read a text file from HDFS, a local file system, or any Hadoop-supported file system URI. Use [SparkContext.textFile](https://spark.apache.org/docs/latest/api/scala/index.html#org.apache.spark.SparkContext) method.
 
 Configuration key | Default | Description
 ------------------|---------|-------------
-path              |    -    | List of paths to read. Path can be a file or directory. 
+**path**          |    -    | List of paths to read. Path can be a file or directory. 
 filters*          |defaultHadoopFilter| List of path filters. 
 
 
